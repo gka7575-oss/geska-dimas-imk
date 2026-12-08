@@ -1,0 +1,537 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Responsif — Mie Ayam Bakso Maulana</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b7713c6fc05f4277===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'chili-accent': '#F66018',
+        'broth-gold': '#D97706',
+        'scallion-success': '#15803D',
+        'on-scallion-success': '#FFFFFF',
+        'light-primary': '#A33900',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#CC4900',
+        'light-on-primary-container': '#FFFBFF',
+        'light-secondary': '#974726',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FF9971',
+        'light-on-secondary-container': '#370E00',
+        'light-tertiary': '#005DA8',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F6',
+        'light-on-background': '#261813',
+        'light-surface': '#FFF8F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF1EC',
+        'light-surface-container': '#FFE9E2',
+        'light-surface-container-high': '#FEE2D9',
+        'light-surface-container-highest': '#F8DDD4',
+        'light-on-surface': '#261813',
+        'light-on-surface-variant': '#5A4138',
+        'light-outline': '#8E7166',
+        'light-outline-variant': '#E2BFB2',
+        'dark-primary': '#FFB599',
+        'dark-on-primary': '#5A1C00',
+        'dark-primary-container': '#F66018',
+        'dark-on-primary-container': '#261813',
+        'dark-secondary': '#FFB599',
+        'dark-on-secondary': '#5A1C00',
+        'dark-secondary-container': '#7C3313',
+        'dark-on-secondary-container': '#FFEDE7',
+        'dark-tertiary': '#A4C9FF',
+        'dark-on-tertiary': '#00315D',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1D100B',
+        'dark-on-background': '#F8DDD4',
+        'dark-surface': '#1D100B',
+        'dark-surface-container-lowest': '#170B07',
+        'dark-surface-container-low': '#261813',
+        'dark-surface-container': '#2B1C17',
+        'dark-surface-container-high': '#362621',
+        'dark-surface-container-highest': '#42312B',
+        'dark-on-surface': '#F8DDD4',
+        'dark-on-surface-variant': '#E2BFB2',
+        'dark-outline': '#A98A7E',
+        'dark-outline-variant': '#5A4138',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '14px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '28px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Archivo"', 'sans-serif'],
+        'headline': ['"Archivo"', 'sans-serif'],
+        'title': ['"Archivo"', 'sans-serif'],
+        'body': ['"Hanken Grotesk"', 'sans-serif'],
+        'label': ['"Hanken Grotesk"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '800' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg-mobile': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&amp;family=Hanken+Grotesk:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <!-- Mandatory Login Gate Overlay -->
+  <div id="web-login-gate" class="fixed inset-0 z-50 bg-light-on-surface/60 flex items-center justify-center p-page-margin">
+    <div class="w-full max-w-md rounded bg-light-surface border border-light-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-primary">Wajib Masuk Akun</span>
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Masuk ke Mie Ayam Bakso Maulana</h2>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+          Setiap pelanggan wajib masuk terlebih dahulu untuk mengakses menu dan memesan online.
+        </p>
+      </div>
+      <form id="web-login-form" class="flex flex-col gap-gutter-md">
+        <label class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Nomor HP atau Email</span>
+          <input type="text" value="geska@mail.com" required class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        </label>
+        <label class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Kata Sandi</span>
+          <input type="password" value="••••••••" required class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        </label>
+        <button type="submit" class="w-full px-gutter-lg py-gutter-md rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-lg">Masuk Sekarang</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <div class="min-h-screen flex flex-col bg-light-surface">
+
+    <!-- Top Website Navigation -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-page-margin lg:px-gutter-xl py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-md">
+          <div class="w-9 h-9 rounded bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]">ramen_dining</span>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Mie Ayam Bakso Maulana</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Ngestiharjo, Kasihan, Bantul</span>
+          </div>
+        </div>
+
+        <nav aria-label="Navigasi website" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#beranda" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary">Beranda</a>
+          <a href="#menu" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface">Menu</a>
+          <a href="#lokasi" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface">Lokasi</a>
+          <a href="#lacak" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface">Pesan &amp; Lacak</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md shrink-0">
+          <button id="web-account-btn" type="button" class="hidden sm:inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-label text-body-sm">
+            <span class="material-symbols-outlined text-[16px] text-light-primary" aria-hidden="true">person</span>
+            <span data-design-text-token="body-sm">Geska</span>
+          </button>
+          <!-- COMPONENT: badge-success -->
+          <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="hidden sm:inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-sm bg-scallion-success text-on-scallion-success font-mono text-label-sm uppercase">
+            <span data-design-text-token="label-sm">Buka</span>
+          </span>
+          <a href="#lacak" data-component-id="button-header-cart" data-component-type="button" data-component-variant="primary" class="inline-flex items-center gap-gutter-sm px-gutter-md sm:px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">shopping_bag</span>
+            <span id="web-cart-badge" data-design-text-token="label-lg" class="tabular-nums">2</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 flex flex-col gap-section">
+      <!-- Hero & Warung Profile Split -->
+      <section id="beranda" class="max-w-6xl w-full mx-auto px-page-margin lg:px-gutter-xl pt-gutter-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 border border-light-outline-variant rounded overflow-hidden bg-light-surface-container-lowest">
+          <!-- Left Info Block -->
+          <div class="lg:col-span-6 bg-light-surface-container-low p-gutter-xl flex flex-col justify-between gap-gutter-lg border-b lg:border-b-0 lg:border-r border-light-outline-variant">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-primary">UMKM Kuliner Bantul</span>
+                <span data-design-text-token="label-sm" class="font-mono text-label-sm text-light-on-surface-variant tabular-nums">• Buka 09.00 – 21.00 WIB</span>
+              </div>
+              <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">
+                Mie Ayam &amp; Bakso Sapi Asli Ngestiharjo
+              </h1>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+                Racikan mie telur kenyal buatan sendiri, topping ayam kecap gurih, dan bakso urat sapi segar. Pesan langsung dari website dengan ongkir lokal Kasihan mulai Rp 3.000.
+              </p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-md">
+              <!-- COMPONENT: button-primary -->
+              <a href="#menu" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Lihat Menu &amp; Pesan</span>
+              </a>
+              <!-- COMPONENT: button-with-icon -->
+              <a href="#lokasi" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded border border-light-outline bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">directions</span>
+                <span data-design-text-token="label-lg">Buka di Maps</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Photo & Location Strip -->
+          <div id="lokasi" class="lg:col-span-6 flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAu1Fg-HlfOOUeuaqS5tM7Tkdacem1_JiVKFPhAnNQssLRxoqbWMHYYLujhT6YlFNMYMMbG4N71EPlVMVjLR3jnw0NQWffiMrpthJsGKGjGHiTeEL6i8OdFJblcEgrwdgsXmM7j5QIwEQK8EU_x5UwQw_Xxzc12gzdr46syPshilRfAA0Datvz3jstPbff7gDjGFu-4hSqeojZy8D6HS5LDRrtkU5Meu-W_YJxcDJjwi4mSdggnxsSENkqS4KY9" alt="Semangkuk Mie Ayam Bakso Maulana hangat" class="w-full h-72 lg:h-80 object-cover" data-stitch-original-src="17c0a3750d758938===../../images/hero_mie_ayam_bakso.jpg">
+            <div class="grid grid-cols-1 sm:grid-cols-2 border-t border-light-outline-variant bg-light-surface-container-lowest">
+              <div class="p-gutter-lg border-b sm:border-b-0 sm:border-r border-light-outline-variant flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-on-surface-variant">Alamat Warung</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Jl. Sonosewu Baru, Ngestiharjo</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Kec. Kasihan, Kab. Bantul, DIY</span>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-on-surface-variant">Layanan Antar Lokal</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">15 – 20 Menit Tiba</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Area Kasihan, UMY &amp; Ringroad Selatan</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Menu Catalog Section -->
+      <section id="menu" class="max-w-6xl w-full mx-auto px-page-margin lg:px-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-primary">Katalog Hidangan</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">Menu Favorit Warung</h2>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <button type="button" data-category="semua" aria-pressed="true" class="web-cat-chip inline-flex items-center px-gutter-md py-gutter-sm rounded-full bg-light-on-surface text-light-surface-container-lowest font-label text-body-sm transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="body-sm">Semua</span>
+            </button>
+            <button type="button" data-category="mie" aria-pressed="false" class="web-cat-chip inline-flex items-center px-gutter-md py-gutter-sm rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-body-sm hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="body-sm">Mie Ayam</span>
+            </button>
+            <button type="button" data-category="bakso" aria-pressed="false" class="web-cat-chip inline-flex items-center px-gutter-md py-gutter-sm rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-body-sm hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="body-sm">Bakso</span>
+            </button>
+            <button type="button" data-category="minum" aria-pressed="false" class="web-cat-chip inline-flex items-center px-gutter-md py-gutter-sm rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-body-sm hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="body-sm">Minuman</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <!-- Card 1 -->
+          <article data-category="mie" class="web-menu-item h-full rounded bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCatRieggW-PfZMBbTC3nYSw8TgA0CtfdRUpbDTmdR9tijWb-yRp6BlRRMQt-MX-QTJW6EEuRfqy1OJHR-3gEm8OnTuL7kyfqGwRL29PQRi9VeaddjwK29syZLsehHhHSVNqS_2D0Tf2pO893TX2u6FhgddB4Kp_17Xah3vM2szovaU6yVC4Ya-NcxEjmzin4lLa-54vnR0hsoxA3STiGAvWjemM_2_AduYSUHnc5iSSuIWppItTGgfyUiRkWU" alt="Mie Ayam Bakso Urat" class="w-full h-44 object-cover" data-stitch-original-src="d0e3be619f279a56===../../images/menu_mie_ayam_urat.jpg">
+            <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Mie Ayam Bakso Urat</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">Mie kenyal racikan sendiri dengan bakso urat sapi asli dan pangsit.</p>
+              </div>
+              <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">Rp 16.000</span>
+                <button type="button" data-price="16000" class="web-add-btn px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-body-sm hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="body-sm">Tambah</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article data-category="bakso" class="web-menu-item h-full rounded bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD2eHMmFlkQQWE3A1eItof3-L8k7JsyfSMdi2MFe0QZJP9JkyCEe7CZDv4bQG3yPM-hLZwBErq2jP6GTvvfIt_qo_lvlog3YocBTZAXie_7UZCjuFF9WsuvUvmdV712swRAF7xOAfF0ICXNyghnnkmh-ElPRxFiCZ6xVDeLEwiNdBzcqOWcbcb2GWaWOtt4onxOvTn6aNp3ZQUshQL2GzN-Af3hTimkDJFtMDJepxHi8EGchCUavTZKHXw" alt="Bakso Telur Komplit" class="w-full h-44 object-cover" data-stitch-original-src="3aa2bae9090f2f99===../../images/menu_bakso_telur.jpg">
+            <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Bakso Telur Komplit</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">Bakso isi telur utuh, mie kuning, bihun, tahu bakso, dan kuah kaldu.</p>
+              </div>
+              <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">Rp 15.000</span>
+                <button type="button" data-price="15000" class="web-add-btn px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-body-sm hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="body-sm">Tambah</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article data-category="mie" class="web-menu-item h-full rounded bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBdlQtMaphzcaZT-L5P83tJVX1V2qBx4MLFsRy5r9fiW9SftmaR0xKxXJejmLv45CiY1Tgo-nVglu13-bPsPv4QEfCqE5kTX3wy6NT0O60ecCa-i9xs8jaFpUnC8l8vW6hyEdzxw1yBSSdMdJ9k28OwshQLeQPcjdYX4Qh0ATbfCBRPkCe-lol0YfFZgGzUAKiIV1Jh3LTKQVbjwJrxVow8z3KgDZQiwH4F77MyKibxVMhYpaI-2VcZHswtsdIB" alt="Mie Ayam Ceker Empuk" class="w-full h-44 object-cover" data-stitch-original-src="d4871f8424e6c559===../../images/menu_mie_ayam_ceker.jpg">
+            <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Mie Ayam Ceker Empuk</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">Topping ayam kecap gurih ditambah 3 ceker bacem empuk.</p>
+              </div>
+              <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">Rp 13.000</span>
+                <button type="button" data-price="13000" class="web-add-btn px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-body-sm hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="body-sm">Tambah</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article data-category="minum" class="web-menu-item h-full rounded bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCQg7-kEdmjWFbx-NvqujhCwU7FDfbHlZt2h2hGiaBtDinlD19TOH1ufW6YRPwnyP3UCFwrH-vNfEhpn8jME6DcF_14PSOnDk-RNMkG2LMa24EoZjD2AgXq4DowGE9tflTFMWZU-L0CBMHUE-zIWMhf6XfqcqScPgpNVLcWCWqBmAaZNa1UmWC_gxsSVQ_jRuD6eV4brnBtz0X6opR5Th83m47mbI8T8WZ7mJ3hF5NtvvseeQkiLrHmFTh1" alt="Es Teh Manis Jumbo" class="w-full h-44 object-cover" data-stitch-original-src="75457769541c49c0===../../images/menu_es_teh_jumbo.jpg">
+            <div class="p-gutter-lg flex-1 flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Es Teh Manis Jumbo</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">Seduhan teh melati khas Bantul dengan gula batu asli.</p>
+              </div>
+              <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">Rp 4.000</span>
+                <button type="button" data-price="4000" class="web-add-btn px-gutter-md py-gutter-xs rounded bg-light-primary text-light-on-primary font-label text-body-sm hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="body-sm">Tambah</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Checkout & Order Tracking Two-Column Split -->
+      <section id="lacak" class="max-w-6xl w-full mx-auto px-page-margin lg:px-gutter-xl pb-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+          <!-- Left: Order & Delivery Checkout -->
+          <div class="lg:col-span-6 rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xl flex flex-col gap-gutter-lg">
+            <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-md">
+              <div>
+                <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-primary">Pesan Online</span>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Keranjang &amp; Pengantaran</h2>
+              </div>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant">QRIS / COD</span>
+            </div>
+
+            <div class="flex flex-col gap-gutter-sm border-b border-light-outline-variant pb-gutter-md">
+              <div class="flex items-baseline justify-between gap-gutter-sm">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">1x Mie Ayam Bakso Urat (Pedas, Kuah Pisah)</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums shrink-0">Rp 16.000</span>
+              </div>
+              <div class="flex items-baseline justify-between gap-gutter-sm">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">1x Es Teh Manis Jumbo</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums shrink-0">Rp 4.000</span>
+              </div>
+              <div class="flex items-baseline justify-between gap-gutter-sm">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Ongkir Lokal Ngestiharjo, Kasihan</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums shrink-0">Rp 3.000</span>
+              </div>
+            </div>
+
+            <!-- COMPONENT: input-field-text -->
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="w-full flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Alamat &amp; Catatan Pengantaran</span>
+              <input type="text" value="Kost Putra Sonosewu No. 14, Ngestiharjo (Kuah pisah)" class="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+
+            <div class="flex items-center justify-between pt-gutter-xs">
+              <div class="flex flex-col">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Total Pembayaran</span>
+                <span id="web-grand-total" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary tabular-nums">Rp 23.000</span>
+              </div>
+              <button type="button" class="px-gutter-xl py-gutter-md rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Pesan Sekarang</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Right: Live Order Tracking -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="lg:col-span-6 rounded bg-light-surface-container-low border border-light-outline-variant p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+            <header class="flex items-center justify-between gap-gutter-sm border-b border-light-outline-variant pb-gutter-md">
+              <div>
+                <span data-design-text-token="label-sm" class="font-mono text-label-sm uppercase text-light-primary">Lacak Pesanan #MLN-042</span>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Sedang Dimasak di Dapur</h2>
+              </div>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md bg-light-primary text-light-on-primary px-gutter-md py-gutter-xs rounded-sm tabular-nums">~12 mnt</span>
+            </header>
+
+            <ol class="flex flex-col gap-gutter-md">
+              <li class="flex items-center gap-gutter-md">
+                <span class="w-7 h-7 rounded-full bg-scallion-success text-on-scallion-success inline-flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[16px]">check</span>
+                </span>
+                <div>
+                  <p data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Pesanan Diterima Warung</p>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">12.14 WIB • Pembayaran QRIS terkonfirmasi</p>
+                </div>
+              </li>
+              <li class="flex items-center gap-gutter-md">
+                <span class="w-7 h-7 rounded-full bg-light-primary text-light-on-primary inline-flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[16px]">soup_kitchen</span>
+                </span>
+                <div>
+                  <p data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Sedang Dimasak di Dapur</p>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">12.16 WIB • Mie &amp; kuah bakso sedang disiapkan</p>
+                </div>
+              </li>
+              <li class="flex items-center gap-gutter-md">
+                <span class="w-7 h-7 rounded-full border border-light-outline bg-light-surface-container-lowest text-light-on-surface-variant inline-flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[16px]">two_wheeler</span>
+                </span>
+                <div>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Kurir Menuju Ngestiharjo</p>
+                </div>
+              </li>
+              <li class="flex items-center gap-gutter-md">
+                <span class="w-7 h-7 rounded-full border border-light-outline bg-light-surface-container-lowest text-light-on-surface-variant inline-flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[16px]">home</span>
+                </span>
+                <div>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Pesanan Tiba</p>
+                </div>
+              </li>
+            </ol>
+
+            <footer class="pt-gutter-xs">
+              <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded border border-light-outline bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg">Hubungi Kurir Warung</span>
+              </button>
+            </footer>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-low">
+      <div class="max-w-6xl mx-auto px-page-margin lg:px-gutter-xl py-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+          © 2026 Mie Ayam Bakso Maulana • Jl. Sonosewu Baru, Ngestiharjo, Kasihan, Bantul
+        </span>
+        <span data-design-text-token="label-sm" class="font-mono text-label-sm text-light-on-surface-variant">
+          BUKA SETIAP HARI 09.00 – 21.00 WIB
+        </span>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var loginGate = document.getElementById('web-login-gate');
+      var loginForm = document.getElementById('web-login-form');
+      var accountBtn = document.getElementById('web-account-btn');
+
+      if (loginForm && loginGate) {
+        loginForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          loginGate.classList.add('hidden');
+        });
+      }
+      if (accountBtn && loginGate) {
+        accountBtn.addEventListener('click', function () {
+          loginGate.classList.remove('hidden');
+        });
+      }
+
+      var count = 2;
+      var total = 23000;
+      var badgeEl = document.getElementById('web-cart-badge');
+      var totalEl = document.getElementById('web-grand-total');
+
+      function formatRp(num) {
+        return 'Rp ' + num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+      }
+
+      document.querySelectorAll('.web-add-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var price = parseInt(btn.getAttribute('data-price') || '0', 10);
+          count += 1;
+          total += price;
+          badgeEl.textContent = count;
+          totalEl.textContent = formatRp(total);
+        });
+      });
+
+      var chips = document.querySelectorAll('.web-cat-chip');
+      var items = document.querySelectorAll('.web-menu-item');
+      chips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          var cat = chip.getAttribute('data-category');
+          chips.forEach(function (c) {
+            c.setAttribute('aria-pressed', 'false');
+            c.className = 'web-cat-chip inline-flex items-center px-gutter-md py-gutter-sm rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-body-sm hover:bg-light-surface-container transition-colors duration-state-change ease-state-change';
+          });
+          chip.setAttribute('aria-pressed', 'true');
+          chip.className = 'web-cat-chip inline-flex items-center px-gutter-md py-gutter-sm rounded-full bg-light-on-surface text-light-surface-container-lowest font-label text-body-sm transition-colors duration-state-change ease-state-change';
+
+          items.forEach(function (item) {
+            if (cat === 'semua' || item.getAttribute('data-category') === cat) {
+              item.classList.remove('hidden');
+            } else {
+              item.classList.add('hidden');
+            }
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

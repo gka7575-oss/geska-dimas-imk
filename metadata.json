@@ -1,0 +1,8 @@
+{
+  "name": "Mie Ayam Bakso Maulana",
+  "description": "Website pemesanan online, katalog menu, dan pelacakan pesanan lokal untuk UMKM Mie Ayam Bakso Maulana di Ngestiharjo, Kasihan, Bantul.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
